@@ -1,0 +1,30 @@
+Official data, Keras Torch backend; native TensorFlow not verified
+Training engines=75, validation=25, test=100, training windows=15338, active sensors=15
+Classical baselines and CNNs trained
+XGBoost models trained
+Clean LSTM trained
+Robust LSTM trained
+{
+  "data_kind": "NASA_FD001_OFFICIAL_SPLIT",
+  "selected": "lstm_robust",
+  "test": {
+    "clean": {
+      "mae": 11.88313063621521,
+      "rmse": 16.670361498392833,
+      "nasa_asymmetric_score": 516.5661934658539,
+      "n": 100
+    },
+    "dropout": {
+      "mae": 13.300203051567077,
+      "rmse": 18.876650654951963,
+      "nasa_asymmetric_score": 973.0299457872802,
+      "n": 100
+    },
+    "bias": {
+      "mae": 14.261391973495483,
+      "rmse": 19.263814703616603,
+      "nasa_asymmetric_score": 875.0861054576718,
+      "n": 100
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "prediction_rows_verified": 2700,
+  "all_nine_saved_models_reloaded": true,
+  "max_roundtrip_abs_error": 1.4210854715202004e-14,
+  "test_metrics_recomputed": true,
+  "selection_rule_verified": true,
+  "api_clean": {
+    "status": "ESTIMATE_ONLY",
+    "rul_cycles": 116.02540588378906,
+    "model": "lstm_robust",
+    "missing_fraction": 0.0,
+    "extreme_fraction": 0.0,
+    "data_kind": "NASA_FD001_OFFICIAL_SPLIT"
+  },
+  "api_missing": {
+    "status": "REVIEW",
+    "rul_cycles": null,
+    "missing_fraction": 1.0,
+    "extreme_fraction": 1.0,
+    "data_kind": "NASA_FD001_OFFICIAL_SPLIT"
+  },
+  "api_invalid_status": 422,
+  "publisher_expected_md5": "79a22f36e80606c69d0e9e4da5bb2b7a",
+  "source_file_sha256": {
+    "train_FD001.txt": "963b5e22825b34d8b21c69e1aeb4af3e647050eb672ee8834ba4b5d91d2de0f8",
+    "test_FD001.txt": "3cda7109ce17bafb5443f2ac926cfcf88154b941b8c4cf95eb55d1ddd6f52851",
+    "RUL_FD001.txt": "a19c8ec94931949d0485bdc35118206e9c81c4547b422efb9cf86f4ceddbceca"
+  },
+  "packages": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scikit-learn": "1.8.0",
+    "torch": "2.10.0+cpu",
+    "keras": "3.13.2",
+    "xgboost": "3.1.3",
+    "shap": "0.50.0",
+    "matplotlib": "3.10.8",
+    "seaborn": "0.13.2",
+    "fastapi": "0.128.2",
+    "pytest": "9.0.2",
+    "joblib": "1.5.3",
+    "httpx": "0.28.1"
+  },
+  "bootstrap_limitations": "Pointwise paired bootstrap across the same 100 test engines, fixed fitted models and corruption realization; no multiple-comparison adjustment, training-seed or corruption-seed variation."
+}
